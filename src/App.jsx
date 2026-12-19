@@ -116,7 +116,7 @@ function App() {
       <nav className="navbar">
         <div className="container navbar-content">
           <a href="#home" className="logo" onClick={closeMenu}>
-            Abdul<span>.</span>
+            Abdulazim <span>.</span>
           </a>
 
           <div className={`nav-links ${menuOpen ? "open" : ""}`}>
@@ -189,7 +189,7 @@ function App() {
                   <span>2026</span>
                 </div>
                 <div className="profile-image-wrapper">
-                  <img src="/profile.jpeg" alt="Abdul Azim Deshmukh" className="profile-image" />
+                  <img src="/profile2.jpeg" alt="Abdul Azim Deshmukh" className="profile-image" />
                 </div>
                 <div className="profile-info">
                   <div>
